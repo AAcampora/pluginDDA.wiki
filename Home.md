@@ -1,0 +1,7 @@
+# What is this plugin
+This plugin has been created for the purpose to help beginner Unity developers to integrate a simple solution for Dynamic Difficulty Adjustments. 
+This plugin will aid the designer by giving them tools to calculate the player's data and calculate shortfalls of that data. Also it will help with adjusting parameters that the designer deems important for the balance of their game. This plugin requires minimum code implementation, while favoring most of it's setup on the Unity inspector. 
+
+# Dynamic Difficulty Adjustments
+The Dynamic Difficulty Adjustment I will be using for the plugin is inspired by the Hamlet System used in Half-Life 2. The way this system works is by projecting observation of the player data (being Health / items in the inventory/ weapon accuracy) as a Gaussian Distribution, or Normal distribution, and calculating the zScore (Standard score) of the latest observation. Normal Distribution is a probability distribution that shows the near mean are more frequent in occurrence than data far from the mean. This distribution is represented as a bell Curve.
+<img src="https://i.ytimg.com/vi/xgQhefFOXrM/maxresdefault.jpg" alt="The Normal Distribution representation" width="300" align="right" /> 
