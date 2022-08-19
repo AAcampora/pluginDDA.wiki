@@ -1,0 +1,1 @@
+<img src="https://user-images.githubusercontent.com/24510934/185641756-818a7be1-2e4d-4782-996a-251ea0288f41.png" alt="The Normal Distribution representation" width="400" align="right" /> 
