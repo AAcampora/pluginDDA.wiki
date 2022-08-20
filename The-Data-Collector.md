@@ -20,4 +20,22 @@ This is a preview of the variable being saved by the Data Collector.
 ### fileName
 This is going to be the name of the `JSON` file our observations will be saved to. When the Data Collector is activated, it will look for a `DDASaveFolder` directory, and save the `JSON` file to that directory. Note that if the Data collector can't Find the `DDASaveFolder` directory, it will create one automatically.
 
+### maximumEntries
+How many observations the data collector will take before starting to discard the oldest observation.
+
+### entryCooldown
+How much time the asset will take before making a new observation.
+
+### calculationCooldown
+How much time the Data collector will take before it will make a new assessment of the value observed normal Distribution.
+
+### negativeDeviation
+This is the threshold that the system will consider for how far in the negative the observation zScore has to be to consider the player in a Failing state
+
+### positiveDeviation
+This is the threshold that the system will consider for how far in the positive side the observation zScore has to be to consider the player in a Outperforming state
+ 
+### currentSkillAssesment
+The current assumption the system has made on the data observed.
+
 
