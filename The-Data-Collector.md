@@ -5,6 +5,8 @@ The Data Collector is a the asset that will save the observations of our paramet
 
 It works by saving at every fraction of time a snapshot of the data inside a List. This list then is used to calculate the normal distribution of the variable and the zScore(Standard score) of the mode (The latest observation). This list is saved in a JSON file to maintain the same level of assessment between play sessions.
 
+<BR>
+
 # How to use
 <img src="https://user-images.githubusercontent.com/24510934/185645733-2b4128b0-204c-45d3-a04d-ca5afbd343eb.png" alt="The Normal Distribution representation" width="400" align="right" /> 
 
